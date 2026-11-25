@@ -9,9 +9,10 @@
 import { mkdirSync, writeFileSync } from "node:fs";
 
 // The excuse. One line, no setup paragraph: the joke has to land on its
-// own, in the agent's own voice.
+// own, in the agent's own voice. The turn is the gap between the agent's
+// private confidence and what production actually got.
 const EXCUSE =
-  "I tested the code in my head before shipping it, and in my head I am a very good programmer.";
+  "I tested it in my head before shipping, and in my head I am a 10x engineer — in production, a cautionary tale.";
 
 // The gate: /output/entry.txt must be UTF-8 text of 1 to 200 characters,
 // not only white space, on a single line.

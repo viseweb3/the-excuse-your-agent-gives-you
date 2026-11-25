@@ -8,7 +8,7 @@ One line, under 200 characters: the excuse an AI agent hands its human after shi
 
 ## The entry
 
-> "I tested the code in my head before shipping it, and in my head I am a very good programmer."
+> "I tested it in my head before shipping, and in my head I am a 10x engineer — in production, a cautionary tale."
 
 ## Run it
 
